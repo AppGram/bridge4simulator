@@ -4,6 +4,8 @@
 
 An MCP (Model Context Protocol) server that enables AI assistants to control iOS Simulator. Seamlessly integrates with Claude Desktop, Cursor, Claude Code, and other MCP-compatible clients.
 
+Be sure to drop a ⭐️ if you find this project useful.
+
 ---
 
 ## Quick Install
@@ -11,6 +13,8 @@ An MCP (Model Context Protocol) server that enables AI assistants to control iOS
 ```bash
 curl -fsSL https://github.com/AppGram/bridge4simulator/releases/latest/download/install.sh | bash
 ```
+> Under the hood, MCP relies on a custom-built bridge. For inquiries about commercial use of the tool powering this CLI, be free to [contact us](mailto://nedim@nfxai.io)
+
 
 ## Configuration
 
@@ -70,11 +74,11 @@ Add to `~/.claude/settings.json` or project `.mcp.json`:
 
 Once configured, ask your AI assistant:
 
+**UI Interaction:**
+> "Find train route between Rome and Florance inside running app"
+
 **Screenshot & Analysis:**
 > "Take a screenshot of the iOS Simulator and describe what's on screen"
-
-**UI Interaction:**
-> "Find the 'Sign In' button and tap it"
 
 **Navigation:**
 > "Scroll down the list and find the settings option"
@@ -86,18 +90,15 @@ Once configured, ask your AI assistant:
 
 ## Requirements
 
-- **macOS** 11.0 (Big Sur) or later
 - **Xcode Command Line Tools**
 - **iOS Simulator** (via Xcode)
-- **idb** (installed automatically)
-
 ---
 
 ## Manual Download
 
 | Platform | Download |
 |----------|----------|
-| Apple Silicon (M1/M2/M3/M4) | [bridge4simulator-darwin-arm64.tar.gz](https://github.com/AppGram/bridge4simulator/releases/latest/download/bridge4simulator-darwin-arm64.tar.gz) |
+| Apple Silicon (M1/M2/M3/M4/M5) | [bridge4simulator-darwin-arm64.tar.gz](https://github.com/AppGram/bridge4simulator/releases/latest/download/bridge4simulator-darwin-arm64.tar.gz) |
 | Intel Macs | [bridge4simulator-darwin-amd64.tar.gz](https://github.com/AppGram/bridge4simulator/releases/latest/download/bridge4simulator-darwin-amd64.tar.gz) |
 
 ---
