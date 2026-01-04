@@ -26,26 +26,33 @@ curl -fsSL https://github.com/AppGram/bridge4simulator/releases/latest/download/
 
 ## Configuration
 
-### Claude Desktop
-
-Add to `~/Library/Application Support/Claude/claude_desktop_config.json`:
-
-```json
-{
-  "mcpServers": {
-    "ios-simulator": {
-      "command": "/usr/local/bin/bridge4simulator",
-      "args": ["mcp"]
-    }
-  }
-}
-```
+First run, in terminal:
+``` bridge4simulator mcp --http```
 
 ### Cursor IDE
 
 Go to **Settings > MCP** and add:
-- **Command**: `bridge4simulator`
-- **Args**: `mcp`
+
+Then add config
+```json
+    "bridge4simulator": {
+       "url": "http://localhost:8080/mcp"
+    },
+```
+
+Or in Claude Desktop config:
+```json
+{
+  "mcpServers": {
+    "bridge4simulator": {
+      "command": "/usr/local/bin/bridge4simulator",
+      "args": ["mcp", "--enable-tools=screenshot"]
+    }
+  }
+}
+```
+> Claude Desktop doesn't support url for local development MCPs.
+
 
 ### Claude Code CLI
 
@@ -55,8 +62,8 @@ Add to `~/.claude/settings.json` or project `.mcp.json`:
 {
   "mcpServers": {
     "ios-simulator": {
-      "command": "bridge4simulator",
-      "args": ["mcp"]
+      "command": "/usr/local/bin/bridge4simulator",
+      "args": ["mcp", "--enable-tools=screenshot"]
     }
   }
 }
