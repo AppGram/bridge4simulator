@@ -2,6 +2,10 @@
 
 > **MCP Server for iOS Simulator Control**
 
+<div align="center">
+  <img src="bridge4simulator-showcase.gif" alt="Bridge for Simulator Showcase">
+</div>
+
 An MCP (Model Context Protocol) server that enables AI assistants to control iOS Simulator. Seamlessly integrates with Claude Desktop, Cursor, Claude Code, and other MCP-compatible clients.
 
 Be sure to drop a ⭐️ if you find this project useful.
