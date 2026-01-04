@@ -6,6 +6,10 @@
   <img src="bridge4simulator-showcase.gif" alt="Bridge for Simulator Showcase">
 </div>
 
+
+Watch full video on [YouTube](https://youtu.be/Smb9acnjams)
+</br>
+
 An MCP (Model Context Protocol) server that enables AI assistants to control iOS Simulator. Seamlessly integrates with Claude Desktop, Cursor, Claude Code, and other MCP-compatible clients.
 
 Be sure to drop a ⭐️ if you find this project useful.
@@ -57,6 +61,14 @@ Add to `~/.claude/settings.json` or project `.mcp.json`:
   }
 }
 ```
+
+## Demo 
+
+This demo highlights autonomous navigation and the internal reasoning process behind task execution. Under the hood, MCP uses a powerful CLI tool that enables instant OCR and UI extraction while keeping token consumption minimal for rapid problem solving.
+
+| Apple Calendar Demo | Apple Maps Demo |
+|--------------------|------------------|
+| <p align="center"><a href="https://youtu.be/axWLHZh2JKY"><img src="https://img.youtube.com/vi/axWLHZh2JKY/maxresdefault.jpg" alt="iOS Simulator Demo"></a><br><i>Task was to create an event on specific date. Click to watch.</i></p> | <p align="center"><a href="https://youtu.be/Smb9acnjams"><img src="https://img.youtube.com/vi/Smb9acnjams/maxresdefault.jpg" alt="Demo"></a><br><i>Task is to find train route from Rome to Padova. Click to watch.</i></p> |
 
 ---
 
