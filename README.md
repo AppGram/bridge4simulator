@@ -91,7 +91,6 @@ This demo highlights autonomous navigation and the internal reasoning process be
 | **UI** | `ui_describe`, `ui_find`, `ui_search`, `ui_summary`, `ui_point`, `ui_ocr` | Accessibility tree and OCR |
 | **Macros** | `macro_play`, `macro_list` | Automation sequences |
 
-> ``swipe`` works only if window can be focused, since it's using MacOS accessibility settings to perform proper swipe
 ---
 
 ## Example Workflows
