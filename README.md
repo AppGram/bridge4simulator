@@ -26,6 +26,7 @@ Brew:
   bridge4simulator --version
 ```
 
+Installer:
 ```bash
 curl -fsSL https://github.com/AppGram/bridge4simulator/releases/latest/download/install.sh | bash
 ```
