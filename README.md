@@ -18,6 +18,14 @@ Be sure to drop a ⭐️ if you find this project useful.
 
 ## Quick Install
 
+Brew:
+
+```bash
+  brew tap AppGram/tap
+  brew install bridge4simulator
+  bridge4simulator --version
+```
+
 ```bash
 curl -fsSL https://github.com/AppGram/bridge4simulator/releases/latest/download/install.sh | bash
 ```
