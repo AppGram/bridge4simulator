@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/appgram-bridge4simulator-badge.png)](https://mseep.ai/app/appgram-bridge4simulator)
+
 # bridge4simulator MCP Server
 
 > **MCP Server for iOS Simulator Control**
